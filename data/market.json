@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T20:34:45.336Z",
-  "snapshotGeneratedAt": "2026-12-28T20:34:45.336Z",
-  "lastSuccessfulMarketFetchAt": "2026-12-28T20:34:45.336Z",
+  "updatedAt": "2026-12-29T03:13:14.630Z",
+  "snapshotGeneratedAt": "2026-12-29T03:13:14.630Z",
+  "lastSuccessfulMarketFetchAt": "2026-12-29T03:13:14.630Z",
   "lastPriceChangeAt": "2026-05-31T15:59:27.114Z",
   "lastMarketQuoteTime": "2026-05-31T00:00:00.000Z",
   "source": "stooq",
@@ -1818,15 +1818,15 @@
       "symbol": "COHR",
       "name": "Coherent",
       "sector": "Semiconductors/optical",
-      "price": 252.9,
-      "close": 252.9,
-      "last": 252.9,
-      "move": -13.79,
+      "price": 252,
+      "close": 252,
+      "last": 252,
+      "move": -14.09,
       "volume": 0,
       "source": "yahoo-chart",
       "sourceSymbol": "COHR",
-      "quoteDate": "2026-12-28",
-      "quoteTime": "20:38:00",
+      "quoteDate": "2026-12-29",
+      "quoteTime": "03:13:20",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -2357,15 +2357,15 @@
       "symbol": "DDOG",
       "name": "Datadog",
       "sector": "Software/observability",
-      "price": 194.11,
-      "close": 194.11,
-      "last": 194.11,
-      "move": -4.44,
+      "price": 194.53,
+      "close": 194.53,
+      "last": 194.53,
+      "move": -4.23,
       "volume": 0,
       "source": "yahoo-chart",
       "sourceSymbol": "DDOG",
-      "quoteDate": "2026-12-28",
-      "quoteTime": "20:38:00",
+      "quoteDate": "2026-12-29",
+      "quoteTime": "03:13:20",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -2462,15 +2462,15 @@
       "symbol": "NOW",
       "name": "ServiceNow",
       "sector": "Software",
-      "price": 79.595,
-      "close": 79.595,
-      "last": 79.595,
-      "move": 0.13,
+      "price": 79.62,
+      "close": 79.62,
+      "last": 79.62,
+      "move": 0.16,
       "volume": 0,
       "source": "yahoo-chart",
       "sourceSymbol": "NOW",
-      "quoteDate": "2026-12-28",
-      "quoteTime": "20:38:00",
+      "quoteDate": "2026-12-29",
+      "quoteTime": "03:13:20",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -8601,15 +8601,15 @@
       "symbol": "AMPG",
       "name": "Amplitech Group",
       "sector": "Semiconductors/AI",
-      "price": 1.78,
-      "close": 1.78,
-      "last": 1.78,
-      "move": -3.78,
+      "price": 1.8,
+      "close": 1.8,
+      "last": 1.8,
+      "move": -2.7,
       "volume": 0,
       "source": "yahoo-chart",
       "sourceSymbol": "AMPG",
-      "quoteDate": "2026-12-28",
-      "quoteTime": "20:38:00",
+      "quoteDate": "2026-12-29",
+      "quoteTime": "03:13:20",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -8622,15 +8622,15 @@
       "symbol": "FCEL",
       "name": "FuelCell Energy",
       "sector": "Energy/clean tech",
-      "price": 6.175,
-      "close": 6.175,
-      "last": 6.175,
-      "move": -11.91,
+      "price": 6.19,
+      "close": 6.19,
+      "last": 6.19,
+      "move": -11.7,
       "volume": 0,
       "source": "yahoo-chart",
       "sourceSymbol": "FCEL",
-      "quoteDate": "2026-12-28",
-      "quoteTime": "20:38:00",
+      "quoteDate": "2026-12-29",
+      "quoteTime": "03:13:20",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -8643,15 +8643,15 @@
       "symbol": "INCY",
       "name": "Incyte",
       "sector": "Healthcare/biotech",
-      "price": 114.26,
-      "close": 114.26,
-      "last": 114.26,
-      "move": -2.63,
+      "price": 114.06,
+      "close": 114.06,
+      "last": 114.06,
+      "move": -2.8,
       "volume": 0,
       "source": "yahoo-chart",
       "sourceSymbol": "INCY",
-      "quoteDate": "2026-12-28",
-      "quoteTime": "20:38:00",
+      "quoteDate": "2026-12-29",
+      "quoteTime": "03:13:20",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -8664,15 +8664,15 @@
       "symbol": "FLNC",
       "name": "Fluence Energy",
       "sector": "Energy/clean tech",
-      "price": 6.398,
-      "close": 6.398,
-      "last": 6.398,
-      "move": -2.4,
+      "price": 6.33,
+      "close": 6.33,
+      "last": 6.33,
+      "move": -3.43,
       "volume": 0,
       "source": "yahoo-chart",
       "sourceSymbol": "FLNC",
-      "quoteDate": "2026-12-28",
-      "quoteTime": "20:38:00",
+      "quoteDate": "2026-12-29",
+      "quoteTime": "03:13:20",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -11404,9 +11404,9 @@
   ],
   "news": [],
   "refreshDiagnostics": {
-    "fetchStarted": "2026-12-28T20:34:45.333Z",
+    "fetchStarted": "2026-12-29T03:13:14.628Z",
     "source": "stooq",
-    "sourceReached": false,
+    "sourceReached": true,
     "downloadedCount": 0,
     "downloadedQuotes": 0,
     "quotesDownloaded": 0,
@@ -11420,27 +11420,16 @@
     "reason": "",
     "marketJsonRewritten": true,
     "newTimestampDetected": true,
-    "previousTimestamp": "2026-12-28T09:45:47.101Z",
-    "newlyGeneratedTimestamp": "2026-12-28T20:34:45.336Z",
+    "previousTimestamp": "2026-12-28T20:34:45.336Z",
+    "newlyGeneratedTimestamp": "2026-12-29T03:13:14.630Z",
     "timestampComparisonResult": "new timestamp differs from previous timestamp",
     "timestampUpdateCodePath": "preserve-existing-quotes-but-accept-usable-snapshot: live refresh 0/300, existing snapshot 520; timestamps advanced",
     "timestampWillAdvance": true,
-    "snapshotGeneratedAt": "2026-12-28T20:34:45.336Z",
-    "lastSuccessfulMarketFetchAt": "2026-12-28T20:34:45.336Z",
+    "snapshotGeneratedAt": "2026-12-29T03:13:14.630Z",
+    "lastSuccessfulMarketFetchAt": "2026-12-29T03:13:14.630Z",
     "lastPriceChangeAt": "2026-05-31T15:59:27.114Z",
     "lastMarketQuoteTime": "2026-05-31T00:00:00.000Z",
     "sourceErrors": [
-      {
-        "batch": [
-          "NVDA",
-          "AMD",
-          "AVGO",
-          "MRVL",
-          "MU"
-        ],
-        "count": 25,
-        "error": "ETIMEDOUT: network timeout"
-      },
       {
         "batch": [
           "POWI",
@@ -11450,7 +11439,18 @@
           "SYNA"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
+      },
+      {
+        "batch": [
+          "NVDA",
+          "AMD",
+          "AVGO",
+          "MRVL",
+          "MU"
+        ],
+        "count": 25,
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11461,7 +11461,7 @@
           "FLEX"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11472,7 +11472,7 @@
           "CRM"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11483,7 +11483,7 @@
           "MNDY"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11494,7 +11494,7 @@
           "CACI"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11505,7 +11505,7 @@
           "AON"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11516,7 +11516,7 @@
           "JNJ"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11527,7 +11527,7 @@
           "CAH"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11538,7 +11538,7 @@
           "TJX"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11549,7 +11549,7 @@
           "SHAK"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11560,7 +11560,7 @@
           "GLW"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11571,7 +11571,7 @@
           "GPC"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11582,7 +11582,7 @@
           "DKNG"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11593,7 +11593,7 @@
           "OTIS"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11604,7 +11604,7 @@
           "LUV"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11615,7 +11615,7 @@
           "VLO"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11626,7 +11626,7 @@
           "SHW"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11637,7 +11637,7 @@
           "WELL"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11648,7 +11648,7 @@
           "XLK"
         ],
         "count": 25,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
@@ -11659,7 +11659,7 @@
           "XRT"
         ],
         "count": 16,
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       }
     ],
     "validationRejectionCounts": {
@@ -11672,7 +11672,7 @@
         "status": "invalid",
         "downloaded": false,
         "validationRule": "source_unavailable",
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "ticker": "AMD",
@@ -11680,7 +11680,7 @@
         "status": "invalid",
         "downloaded": false,
         "validationRule": "source_unavailable",
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "ticker": "AVGO",
@@ -11688,7 +11688,7 @@
         "status": "invalid",
         "downloaded": false,
         "validationRule": "source_unavailable",
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "ticker": "MRVL",
@@ -11696,7 +11696,7 @@
         "status": "invalid",
         "downloaded": false,
         "validationRule": "source_unavailable",
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "ticker": "MU",
@@ -11704,7 +11704,7 @@
         "status": "invalid",
         "downloaded": false,
         "validationRule": "source_unavailable",
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "ticker": "ARM",
@@ -11712,7 +11712,7 @@
         "status": "invalid",
         "downloaded": false,
         "validationRule": "source_unavailable",
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "ticker": "TSM",
@@ -11720,7 +11720,7 @@
         "status": "invalid",
         "downloaded": false,
         "validationRule": "source_unavailable",
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "ticker": "QCOM",
@@ -11728,7 +11728,7 @@
         "status": "invalid",
         "downloaded": false,
         "validationRule": "source_unavailable",
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "ticker": "TXN",
@@ -11736,7 +11736,7 @@
         "status": "invalid",
         "downloaded": false,
         "validationRule": "source_unavailable",
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "ticker": "ADI",
@@ -11744,7 +11744,7 @@
         "status": "invalid",
         "downloaded": false,
         "validationRule": "source_unavailable",
-        "error": "ETIMEDOUT: network timeout"
+        "error": "HTTP_STATUS: HTTP 404"
       }
     ],
     "portfolioPatchTickers": [
@@ -11765,16 +11765,16 @@
       "FCEL"
     ],
     "portfolioPatchAcceptedTickers": [
-      "AMPG:yahoo-chart:1.78",
-      "FCEL:yahoo-chart:6.175",
-      "INCY:yahoo-chart:114.26",
-      "FLNC:yahoo-chart:6.398",
-      "COHR:yahoo-chart:252.9",
-      "NOW:yahoo-chart:79.595",
-      "DDOG:yahoo-chart:194.11"
+      "AMPG:yahoo-chart:1.8",
+      "FCEL:yahoo-chart:6.19",
+      "INCY:yahoo-chart:114.06",
+      "FLNC:yahoo-chart:6.33",
+      "COHR:yahoo-chart:252",
+      "NOW:yahoo-chart:79.62",
+      "DDOG:yahoo-chart:194.53"
     ]
   },
-  "lastRefreshAttemptAt": "2026-12-28T20:34:45.336Z",
+  "lastRefreshAttemptAt": "2026-12-29T03:13:14.630Z",
   "lastRefreshAttemptStatus": "live refresh below minimum 0/300; existing snapshot accepted",
   "lastRefreshAttemptSuccess": true,
   "staleSnapshot": false
