@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T08:27:03.141Z",
-  "snapshotGeneratedAt": "2026-12-31T08:27:03.141Z",
-  "lastSuccessfulMarketFetchAt": "2026-12-31T08:27:03.141Z",
+  "updatedAt": "2026-12-31T16:38:29.157Z",
+  "snapshotGeneratedAt": "2026-12-31T16:38:29.157Z",
+  "lastSuccessfulMarketFetchAt": "2026-12-31T16:38:29.157Z",
   "lastPriceChangeAt": "2026-05-31T15:59:27.114Z",
   "lastMarketQuoteTime": "2026-05-31T00:00:00.000Z",
   "source": "stooq",
@@ -1818,15 +1818,15 @@
       "symbol": "COHR",
       "name": "Coherent",
       "sector": "Semiconductors/optical",
-      "price": 244.52,
-      "close": 244.52,
-      "last": 244.52,
-      "move": -1.65,
+      "price": 240.595,
+      "close": 240.595,
+      "last": 240.595,
+      "move": -8.08,
       "volume": 0,
       "source": "yahoo-chart",
       "sourceSymbol": "COHR",
       "quoteDate": "2026-12-31",
-      "quoteTime": "08:27:08",
+      "quoteTime": "16:38:34",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -2357,15 +2357,15 @@
       "symbol": "DDOG",
       "name": "Datadog",
       "sector": "Software/observability",
-      "price": 202.44,
-      "close": 202.44,
-      "last": 202.44,
-      "move": 3.05,
+      "price": 203.34,
+      "close": 203.34,
+      "last": 203.34,
+      "move": 4.17,
       "volume": 0,
       "source": "yahoo-chart",
       "sourceSymbol": "DDOG",
       "quoteDate": "2026-12-31",
-      "quoteTime": "08:27:08",
+      "quoteTime": "16:38:35",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -2462,15 +2462,15 @@
       "symbol": "NOW",
       "name": "ServiceNow",
       "sector": "Software",
-      "price": 81.02,
-      "close": 81.02,
-      "last": 81.02,
-      "move": 2.69,
+      "price": 79.74,
+      "close": 79.74,
+      "last": 79.74,
+      "move": 2.13,
       "volume": 0,
       "source": "yahoo-chart",
       "sourceSymbol": "NOW",
       "quoteDate": "2026-12-31",
-      "quoteTime": "08:27:08",
+      "quoteTime": "16:38:35",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -8601,15 +8601,15 @@
       "symbol": "AMPG",
       "name": "Amplitech Group",
       "sector": "Semiconductors/AI",
-      "price": 1.66,
-      "close": 1.66,
-      "last": 1.66,
-      "move": -8.29,
+      "price": 1.635,
+      "close": 1.635,
+      "last": 1.635,
+      "move": -11.14,
       "volume": 0,
       "source": "yahoo-chart",
       "sourceSymbol": "AMPG",
       "quoteDate": "2026-12-31",
-      "quoteTime": "08:27:08",
+      "quoteTime": "16:38:34",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -8622,15 +8622,15 @@
       "symbol": "FCEL",
       "name": "FuelCell Energy",
       "sector": "Energy/clean tech",
-      "price": 5.72,
-      "close": 5.72,
-      "last": 5.72,
-      "move": -8.92,
+      "price": 5.423,
+      "close": 5.423,
+      "last": 5.423,
+      "move": -11.96,
       "volume": 0,
       "source": "yahoo-chart",
       "sourceSymbol": "FCEL",
       "quoteDate": "2026-12-31",
-      "quoteTime": "08:27:08",
+      "quoteTime": "16:38:34",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -8643,15 +8643,15 @@
       "symbol": "INCY",
       "name": "Incyte",
       "sector": "Healthcare/biotech",
-      "price": 113.21,
-      "close": 113.21,
-      "last": 113.21,
-      "move": -0.75,
+      "price": 112.395,
+      "close": 112.395,
+      "last": 112.395,
+      "move": -1.65,
       "volume": 0,
       "source": "yahoo-chart",
       "sourceSymbol": "INCY",
       "quoteDate": "2026-12-31",
-      "quoteTime": "08:27:08",
+      "quoteTime": "16:38:34",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -8664,15 +8664,15 @@
       "symbol": "FLNC",
       "name": "Fluence Energy",
       "sector": "Energy/clean tech",
-      "price": 6.04,
-      "close": 6.04,
-      "last": 6.04,
-      "move": -0.49,
+      "price": 5.765,
+      "close": 5.765,
+      "last": 5.765,
+      "move": -8.78,
       "volume": 0,
       "source": "yahoo-chart",
       "sourceSymbol": "FLNC",
       "quoteDate": "2026-12-31",
-      "quoteTime": "08:27:08",
+      "quoteTime": "16:38:34",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -11404,7 +11404,7 @@
   ],
   "news": [],
   "refreshDiagnostics": {
-    "fetchStarted": "2026-12-31T08:27:03.139Z",
+    "fetchStarted": "2026-12-31T16:38:29.154Z",
     "source": "stooq",
     "sourceReached": true,
     "downloadedCount": 0,
@@ -11420,27 +11420,16 @@
     "reason": "",
     "marketJsonRewritten": true,
     "newTimestampDetected": true,
-    "previousTimestamp": "2026-12-31T01:28:35.282Z",
-    "newlyGeneratedTimestamp": "2026-12-31T08:27:03.141Z",
+    "previousTimestamp": "2026-12-31T08:27:03.141Z",
+    "newlyGeneratedTimestamp": "2026-12-31T16:38:29.157Z",
     "timestampComparisonResult": "new timestamp differs from previous timestamp",
     "timestampUpdateCodePath": "preserve-existing-quotes-but-accept-usable-snapshot: live refresh 0/300, existing snapshot 520; timestamps advanced",
     "timestampWillAdvance": true,
-    "snapshotGeneratedAt": "2026-12-31T08:27:03.141Z",
-    "lastSuccessfulMarketFetchAt": "2026-12-31T08:27:03.141Z",
+    "snapshotGeneratedAt": "2026-12-31T16:38:29.157Z",
+    "lastSuccessfulMarketFetchAt": "2026-12-31T16:38:29.157Z",
     "lastPriceChangeAt": "2026-05-31T15:59:27.114Z",
     "lastMarketQuoteTime": "2026-05-31T00:00:00.000Z",
     "sourceErrors": [
-      {
-        "batch": [
-          "NVDA",
-          "AMD",
-          "AVGO",
-          "MRVL",
-          "MU"
-        ],
-        "count": 25,
-        "error": "HTTP_STATUS: HTTP 404"
-      },
       {
         "batch": [
           "POWI",
@@ -11454,11 +11443,11 @@
       },
       {
         "batch": [
-          "COHU",
-          "BRKR",
-          "VNT",
-          "KEYS",
-          "FLEX"
+          "NVDA",
+          "AMD",
+          "AVGO",
+          "MRVL",
+          "MU"
         ],
         "count": 25,
         "error": "HTTP_STATUS: HTTP 404"
@@ -11476,11 +11465,11 @@
       },
       {
         "batch": [
-          "PATH",
-          "BILL",
-          "ESTC",
-          "GTLB",
-          "MNDY"
+          "COHU",
+          "BRKR",
+          "VNT",
+          "KEYS",
+          "FLEX"
         ],
         "count": 25,
         "error": "HTTP_STATUS: HTTP 404"
@@ -11498,11 +11487,11 @@
       },
       {
         "batch": [
-          "CME",
-          "ICE",
-          "SPGI",
-          "MCO",
-          "AON"
+          "PATH",
+          "BILL",
+          "ESTC",
+          "GTLB",
+          "MNDY"
         ],
         "count": 25,
         "error": "HTTP_STATUS: HTTP 404"
@@ -11520,11 +11509,11 @@
       },
       {
         "batch": [
-          "CI",
-          "CVS",
-          "MCK",
-          "COR",
-          "CAH"
+          "CME",
+          "ICE",
+          "SPGI",
+          "MCO",
+          "AON"
         ],
         "count": 25,
         "error": "HTTP_STATUS: HTTP 404"
@@ -11542,11 +11531,11 @@
       },
       {
         "batch": [
-          "YUM",
-          "DPZ",
-          "DRI",
-          "WING",
-          "SHAK"
+          "CI",
+          "CVS",
+          "MCK",
+          "COR",
+          "CAH"
         ],
         "count": 25,
         "error": "HTTP_STATUS: HTTP 404"
@@ -11564,11 +11553,11 @@
       },
       {
         "batch": [
-          "CVNA",
-          "CAR",
-          "AZO",
-          "ORLY",
-          "GPC"
+          "YUM",
+          "DPZ",
+          "DRI",
+          "WING",
+          "SHAK"
         ],
         "count": 25,
         "error": "HTTP_STATUS: HTTP 404"
@@ -11586,11 +11575,11 @@
       },
       {
         "batch": [
-          "PCAR",
-          "FAST",
-          "GWW",
-          "WAB",
-          "OTIS"
+          "CVNA",
+          "CAR",
+          "AZO",
+          "ORLY",
+          "GPC"
         ],
         "count": 25,
         "error": "HTTP_STATUS: HTTP 404"
@@ -11602,6 +11591,17 @@
           "UAL",
           "AAL",
           "LUV"
+        ],
+        "count": 25,
+        "error": "HTTP_STATUS: HTTP 404"
+      },
+      {
+        "batch": [
+          "PCAR",
+          "FAST",
+          "GWW",
+          "WAB",
+          "OTIS"
         ],
         "count": 25,
         "error": "HTTP_STATUS: HTTP 404"
@@ -11765,16 +11765,16 @@
       "FCEL"
     ],
     "portfolioPatchAcceptedTickers": [
-      "AMPG:yahoo-chart:1.66",
-      "FCEL:yahoo-chart:5.72",
-      "INCY:yahoo-chart:113.21",
-      "FLNC:yahoo-chart:6.04",
-      "COHR:yahoo-chart:244.52",
-      "NOW:yahoo-chart:81.02",
-      "DDOG:yahoo-chart:202.44"
+      "AMPG:yahoo-chart:1.635",
+      "FCEL:yahoo-chart:5.423",
+      "INCY:yahoo-chart:112.395",
+      "FLNC:yahoo-chart:5.765",
+      "COHR:yahoo-chart:240.595",
+      "NOW:yahoo-chart:79.74",
+      "DDOG:yahoo-chart:203.34"
     ]
   },
-  "lastRefreshAttemptAt": "2026-12-31T08:27:03.141Z",
+  "lastRefreshAttemptAt": "2026-12-31T16:38:29.157Z",
   "lastRefreshAttemptStatus": "live refresh below minimum 0/300; existing snapshot accepted",
   "lastRefreshAttemptSuccess": true,
   "staleSnapshot": false
