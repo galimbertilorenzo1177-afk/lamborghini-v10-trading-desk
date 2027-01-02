@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T00:11:42.276Z",
-  "snapshotGeneratedAt": "2027-01-02T00:11:42.276Z",
-  "lastSuccessfulMarketFetchAt": "2027-01-02T00:11:42.276Z",
+  "updatedAt": "2027-01-02T06:13:13.070Z",
+  "snapshotGeneratedAt": "2027-01-02T06:13:13.070Z",
+  "lastSuccessfulMarketFetchAt": "2027-01-02T06:13:13.070Z",
   "lastPriceChangeAt": "2026-05-31T15:59:27.114Z",
   "lastMarketQuoteTime": "2026-05-31T00:00:00.000Z",
   "source": "stooq",
@@ -1826,7 +1826,7 @@
       "source": "yahoo-chart",
       "sourceSymbol": "COHR",
       "quoteDate": "2027-01-02",
-      "quoteTime": "00:11:48",
+      "quoteTime": "06:13:18",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -2365,7 +2365,7 @@
       "source": "yahoo-chart",
       "sourceSymbol": "DDOG",
       "quoteDate": "2027-01-02",
-      "quoteTime": "00:11:48",
+      "quoteTime": "06:13:18",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -2470,7 +2470,7 @@
       "source": "yahoo-chart",
       "sourceSymbol": "NOW",
       "quoteDate": "2027-01-02",
-      "quoteTime": "00:11:48",
+      "quoteTime": "06:13:18",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -8609,7 +8609,7 @@
       "source": "yahoo-chart",
       "sourceSymbol": "AMPG",
       "quoteDate": "2027-01-02",
-      "quoteTime": "00:11:47",
+      "quoteTime": "06:13:18",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -8630,7 +8630,7 @@
       "source": "yahoo-chart",
       "sourceSymbol": "FCEL",
       "quoteDate": "2027-01-02",
-      "quoteTime": "00:11:47",
+      "quoteTime": "06:13:18",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -8651,7 +8651,7 @@
       "source": "yahoo-chart",
       "sourceSymbol": "INCY",
       "quoteDate": "2027-01-02",
-      "quoteTime": "00:11:47",
+      "quoteTime": "06:13:18",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -8672,7 +8672,7 @@
       "source": "yahoo-chart",
       "sourceSymbol": "FLNC",
       "quoteDate": "2027-01-02",
-      "quoteTime": "00:11:47",
+      "quoteTime": "06:13:18",
       "status": "ok",
       "valid": true,
       "downloaded": true,
@@ -11404,7 +11404,7 @@
   ],
   "news": [],
   "refreshDiagnostics": {
-    "fetchStarted": "2027-01-02T00:11:42.274Z",
+    "fetchStarted": "2027-01-02T06:13:13.067Z",
     "source": "stooq",
     "sourceReached": true,
     "downloadedCount": 0,
@@ -11420,13 +11420,13 @@
     "reason": "",
     "marketJsonRewritten": true,
     "newTimestampDetected": true,
-    "previousTimestamp": "2027-01-01T18:31:57.405Z",
-    "newlyGeneratedTimestamp": "2027-01-02T00:11:42.276Z",
+    "previousTimestamp": "2027-01-02T00:11:42.276Z",
+    "newlyGeneratedTimestamp": "2027-01-02T06:13:13.070Z",
     "timestampComparisonResult": "new timestamp differs from previous timestamp",
     "timestampUpdateCodePath": "preserve-existing-quotes-but-accept-usable-snapshot: live refresh 0/300, existing snapshot 520; timestamps advanced",
     "timestampWillAdvance": true,
-    "snapshotGeneratedAt": "2027-01-02T00:11:42.276Z",
-    "lastSuccessfulMarketFetchAt": "2027-01-02T00:11:42.276Z",
+    "snapshotGeneratedAt": "2027-01-02T06:13:13.070Z",
+    "lastSuccessfulMarketFetchAt": "2027-01-02T06:13:13.070Z",
     "lastPriceChangeAt": "2026-05-31T15:59:27.114Z",
     "lastMarketQuoteTime": "2026-05-31T00:00:00.000Z",
     "sourceErrors": [
@@ -11630,22 +11630,22 @@
       },
       {
         "batch": [
-          "EQIX",
-          "CCI",
-          "PSA",
-          "O",
-          "WELL"
+          "QQQ",
+          "SPY",
+          "IWM",
+          "DIA",
+          "XLK"
         ],
         "count": 25,
         "error": "HTTP_STATUS: HTTP 404"
       },
       {
         "batch": [
-          "QQQ",
-          "SPY",
-          "IWM",
-          "DIA",
-          "XLK"
+          "EQIX",
+          "CCI",
+          "PSA",
+          "O",
+          "WELL"
         ],
         "count": 25,
         "error": "HTTP_STATUS: HTTP 404"
@@ -11774,7 +11774,7 @@
       "DDOG:yahoo-chart:200.73"
     ]
   },
-  "lastRefreshAttemptAt": "2027-01-02T00:11:42.276Z",
+  "lastRefreshAttemptAt": "2027-01-02T06:13:13.070Z",
   "lastRefreshAttemptStatus": "live refresh below minimum 0/300; existing snapshot accepted",
   "lastRefreshAttemptSuccess": true,
   "staleSnapshot": false
